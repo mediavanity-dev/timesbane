@@ -32,7 +32,7 @@ const SCENES = [
   [33, 8, { h: 'Northern lights <em>at your fingertips</em>', p: 'The real Sun, Moon, sky and space weather' }],
   [39, 14, { h: 'Drift <em>into the deep</em>', p: 'Glowing creatures, slow sound, no words' }],
   [45, 10, { h: 'Tilt, touch <em>and listen</em>', p: 'Everything responds, and makes its own sound' }],
-  [47, 12, { h: 'Forty-eight <em>living movements</em>', p: 'New colours, shapes and secrets every visit' }],
+  [47, 12, { h: 'Forty-eight <em>living movements</em>', p: 'New colors, shapes and secrets every visit' }],
 ];
 const DEVICES = {
   iPhone: { w: 402, h: 874, dpr: 3, s: 0.74, capTop: 46, devTop: 206, pad: 22, h1: 29, sub: 15, r: 40, bezel: 7, mobile: true },

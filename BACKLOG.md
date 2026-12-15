@@ -19,8 +19,8 @@ and for making the content far more variable, are in [IPHONE_APP.md](IPHONE_APP.
 |---|---|
 | Aircraft overhead (OpenSky Network) | Its API doesn't allow calls from other websites (CORS), so it would need a small server proxy |
 | NASA DONKI solar events | Didn't respond during testing; replaced by NOAA's live X-ray flare feed |
-| Palette from NASA's astronomy picture of the day | The images can't be read pixel by pixel from another site; the Art Institute of Chicago's colour data is used instead |
-| Distance travelled since the *last* visit | Would mean storing a location between visits, which the privacy promise rules out; only movement during a visit is used |
+| Palette from NASA's astronomy picture of the day | The images can't be read pixel by pixel from another site; the Art Institute of Chicago's color data is used instead |
+| Distance traveled since the *last* visit | Would mean storing a location between visits, which the privacy promise rules out; only movement during a visit is used |
 | Holiday date tables after 2030 | Lunar New Year, Diwali, Eid, Holi and Hanukkah dates are built in through 2030; extend before then (public holidays from Nager.Date need no update) |
 
 ## New ideas

@@ -54,14 +54,14 @@ Capacitor 8 around `index.html`, like the other apps. Points to watch:
 3. **A full genome per movement.** Palette, symmetry, tempo, scale, rule and sound drawn from the visit or day seed,
    over much wider ranges (Gray–Scott alone has dozens of regimes; Skin uses a handful).
 4. **More from the phone (all opt-in):** barometer and altitude; compass heading; steps walked ("walk to grow");
-   microphone as breath or wind; camera colours as a palette, processed on the phone.
+   microphone as breath or wind; camera colors as a palette, processed on the phone.
 5. **More of the world:** planets at true positions (BACKLOG); moon phase and local tide; aurora (Kp) index;
    ISS overhead; sunrise light angle; weather as sound (BACKLOG).
 6. **Longer time scales:** once-per-person doors; a shared piece that takes a real year; movements that exist only at
    a solstice or full moon; a personal garden that lasts months (a Frost crystal that keeps every visit's shape).
 7. **New movement ideas:**
    - Fireflies falling into sync (Kuramoto)
-   - Slime-mould networks (Physarum)
+   - Slime-mold networks (Physarum)
    - A ripple tank of interfering waves
    - A Shepard tone, a scale that rises forever
    - Penrose tiles growing without repeating

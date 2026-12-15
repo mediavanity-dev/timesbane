@@ -2767,7 +2767,7 @@ function Rings() {
       g.globalCompositeOperation = 'source-over'; g.globalAlpha = 1;
       g.fillStyle = 'rgba(5,4,7,.4)'; g.fillRect(0, 0, W, H);
       const gold = openT >= 0 ? Math.min(1, openT / 1.5) : 0;
-      // the light at the centre, and how far it escapes
+      // the light at the center, and how far it escapes
       g.globalCompositeOperation = 'lighter';
       const cg = g.createRadialGradient(cx, cy, 0, cx, cy, r0 * 1.1);
       cg.addColorStop(0, 'rgba(255,214,150,.9)'); cg.addColorStop(1, 'rgba(255,170,90,0)');
@@ -2961,8 +2961,8 @@ function Ant() {
 
 // ======================================================================
 // XX. FLOCK — a murmuration: each bird only follows its nearest
-//     neighbours. Your finger is a falcon. Circle them, steadily, and
-//     they begin to turn around a still centre.
+//     neighbors. Your finger is a falcon. Circle them, steadily, and
+//     they begin to turn around a still center.
 // ======================================================================
 function Flock() {
   const R = rng((MEM.visits * 911 + Date.now()) | 0);
@@ -2991,7 +2991,7 @@ function Flock() {
       }
       swirl *= Math.pow(.997, d60);
       wind.x = lerp(wind.x, TILT.rx * .06, .05); wind.y = lerp(wind.y, TILT.ry * .06, .05);
-      // neighbours through a coarse grid
+      // neighbors through a coarse grid
       cell = P0.vis; const gw = Math.ceil(W / cell) + 1, map = new Map();
       B.forEach((b, i) => { const k = (b.y / cell | 0) * gw + (b.x / cell | 0); let a = map.get(k); if (!a) map.set(k, a = []); a.push(i); });
       const sep2 = P0.sep * P0.sep, vis2 = P0.vis * P0.vis, fs = [...P.values()];
@@ -3018,7 +3018,7 @@ function Flock() {
         const qx = b.x - mx, qy = b.y - my, qr = Math.hypot(qx, qy) + 1; L += (qx * b.vy - qy * b.vx) / (qr * (s + .01));
       }
       speed /= N; L = Math.abs(L / N);
-      // a mill: the whole flock circling one empty centre
+      // a mill: the whole flock circling one empty center
       if (L > .6) millT += dt; else millT = Math.max(0, millT - dt * 2);
       if (millT > 3 && !milled) { milled = true; found('mill'); [0, 7, 12, 16].forEach((q, i) => S.note(scaleNote(52, q), { g: .04, d: 4, at: i * .2 })); }
       if (T - lastF > .11) { lastF = T; S.noise({ dur: .12, f: 900 + speed * 300, q: .6, g: clamp(speed / 120, .004, .03), pan: clamp((mx / W) * 2 - 1, -1, 1), wet: .3 }); }
@@ -3093,7 +3093,7 @@ function Harmonograph() {
 
 // ======================================================================
 // XXII. SANDPILE — grains fall one at a time. Any square holding four
-//       spills one onto each neighbour. Mostly nothing happens; now and
+//       spills one onto each neighbor. Mostly nothing happens; now and
 //       then one grain moves everything.
 // ======================================================================
 function Sandpile() {
@@ -3331,7 +3331,7 @@ function Fireflies() {
     grass = mk(W, H * .22); const x = grass.getContext('2d'); x.strokeStyle = 'rgba(14,20,16,1)'; x.lineWidth = 1.4;
     for (let i = 0; i < W / 2; i++) { const bx = R() * W, h = grass.height * (.3 + R() * .7); x.beginPath(); x.moveTo(bx, grass.height); x.quadraticCurveTo(bx + (R() - .5) * 20, grass.height - h * .6, bx + (R() - .5) * 30, grass.height - h); x.stroke(); }
   }
-  // pulse coupling: a flash pushes the neighbours' clocks forward; any pushed past one flash too, at once
+  // pulse coupling: a flash pushes the neighbors' clocks forward; any pushed past one flash too, at once
   function flash(list) {
     const r2 = (Math.min(W, H) * .3) ** 2, q = list.slice(); let n = 0;
     for (const a of q) a.ft = T;
@@ -4379,7 +4379,7 @@ const allDoable3 = () => DOABLE3.every(id => MEM.found[id]);
 // ======================================================================
 // LENSES — now and then a movement is seen through something: a mirror,
 //          an echo, a window in a window, a slow focus, a drifting
-//          colour, a shy grey, slowed time, a sway. Twist two fingers
+//          colour, a shy gray, slowed time, a sway. Twist two fingers
 //          to turn the lens.
 // ======================================================================
 const LENSES = ['mirror', 'quad', 'echo', 'droste', 'focus', 'drift', 'shy', 'slow', 'sway'];

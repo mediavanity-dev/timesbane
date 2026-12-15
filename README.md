@@ -23,7 +23,7 @@ Forty-eight movements drift into one another on their own. Add `#m0` to `#m47` t
 |---|---|---|---|
 | 0 | Shy | Looking at something changes it | A flowing swarm of light. Touch and everything freezes, desaturates and goes quiet, and you hear a heartbeat (with a vibration on Android). Let go and the swarm rushes to where your finger was. Leave it alone and hold the phone still, and it slowly forms an eye that blinks and looks at you, or at where you were, or at the ghost of your past gestures. A shake scatters it |
 | 1 | Unbreaking | Time running backwards | Paper covered in black shards. Tap and the shards fly back together (accelerating, as in a rewound film) into a vessel with gold kintsugi seams, which rings like a bell. After a few seconds it breaks again; tap a whole vessel to break it sooner. Drag to sweep debris, tilt to slide it, shake to shatter everything. Vessel shapes are new each visit |
-| 2 | The Cave | Dimensions we can't see | A tesseract, a 24-cell or a Clifford torus turning in four dimensions, coloured by its depth in the fourth. You hear each vertex as it crosses into our 3D. Drag (or scroll) to rotate in 4D, tap to make it glow, double-tap for the next shape, tilt or shake to spin it. A small figure on the floor watches its shadow |
+| 2 | The Cave | Dimensions we can't see | A tesseract, a 24-cell or a Clifford torus turning in four dimensions, colored by its depth in the fourth. You hear each vertex as it crosses into our 3D. Drag (or scroll) to rotate in 4D, tap to make it glow, double-tap for the next shape, tilt or shake to spin it. A small figure on the floor watches its shadow |
 | 3 | Asemic | Meaning comes from the reader | An invisible hand writes in a script that isn't a language (a new alphabet every visit). Every few words a *real* word appears in letters and soon fades, but it is in code: each letter is shifted along the alphabet by an amount set by today's date (1 to 25 places, a new cipher each day of the month, accents dropped). Decoded, across many words they form sentences ("nobody is writing this", "meaning arrives from you"…) in your language. Drag to smudge the wet ink, tap to move the pen |
 | 4 | Droste | Self-reference | A rainbow tunnel of phone screens inside phone screens. Draw into it and your lines spiral down, with a voice that echoes (the sound repeats itself, like the picture). Hold still and the tunnel reverses, pouring screens out toward you. Tilt bends it, scrolling pushes it in or out, shake bursts it; speed and spin are new each visit |
 | 5 | Absence | Things grow when you aren't looking | A tree under the real sky. Hold your finger down and darkness spreads (eyes closed); in the dark the tree grows fast, with a rising melody. Leave the tab and it grows while you're gone. Once in bloom, petals fall, the tree dies and a new seed sprouts. Tilt is wind, shake knocks the blossoms off. One star for each of your visits; the newest one pulses |
@@ -39,14 +39,14 @@ Forty-eight movements drift into one another on their own. Add `#m0` to `#m47` t
 | 15 | Skin | Patterns from two chemicals (Gray–Scott reaction-diffusion) | The same equations that paint spots, stripes, coral and mazes on animals. Today's pattern type is set by the date (and nudged by the temperature where you are). Paint with your finger to seed it; shake scatters seeds |
 | 16 | Rings | A lock made of light | Concentric rings around a light, each with one gap. Drag a ring to turn it; it also turns the next ring out, by a ratio that's new each visit (sometimes the other way). Line up every gap and the light escapes. Each ring hums an interval that's out of tune until its gap agrees with the one inside it, so you can solve it by ear. The rings drift until you touch them. Scroll turns the ring under the mouse; double-tap adds a ring; shake scrambles them |
 | 17 | Labyrinth | Finding your way by sound | A new maze every visit, in the dark, lit only around a rolling light. Tilt the phone to roll it (or drag: the light follows your finger or the mouse). Walls you've passed stay faintly remembered. The heart of the maze glows and hums; the hum gets louder and moves across the stereo field as you get closer. Reach it and the maze lights up in gold; the next one is bigger. Double-tap for a new maze; shake rattles the light |
-| 18 | Ant | One rule, enormous consequences (Langton's ant) | A creature turns one way on one colour and the other way on another, recolouring as it leaves. A new rule each visit, from the classic two-colour ant to multi-colour turmites that grow symmetric shapes or spirals. It starts slowly and speeds up; each step is a note. Tap to add another ant (up to five); double-tap for a new rule; shake erases patches |
-| 19 | Flock | Order from neighbours (a murmuration) | Each bird only follows its nearest neighbours, and the whole sky moves as one. Your finger is a falcon: they part around it. Tilt is wind. Each visit gets its own flock temperament. Their wings are a soft hiss that rises with their speed |
+| 18 | Ant | One rule, enormous consequences (Langton's ant) | A creature turns one way on one color and the other way on another, recolouring as it leaves. A new rule each visit, from the classic two-color ant to multi-color turmites that grow symmetric shapes or spirals. It starts slowly and speeds up; each step is a note. Tap to add another ant (up to five); double-tap for a new rule; shake erases patches |
+| 19 | Flock | Order from neighbors (a murmuration) | Each bird only follows its nearest neighbors, and the whole sky moves as one. Your finger is a falcon: they part around it. Tilt is wind. Each visit gets its own flock temperament. Their wings are a soft hiss that rises with their speed |
 | 20 | Harmonograph | Ratios you can see and hear | Two pendulums share one pen; their frequencies are *almost* a simple ratio (3:2, 4:3, 5:4…), so the drawing slowly precesses and you hear the two tones beat. Drag sideways to tune the ratio (or scroll for fine tuning), up and down to change the phase; tap to swing it again |
-| 21 | Sandpile | Self-organised criticality | Grains fall one at a time onto the centre; any square holding four spills one onto each neighbour. The pile grows into a fractal. Hold a finger to pour grains there. Each avalanche is heard by its size, from a tick to a long roar. Shake drops a grain everywhere at once |
+| 21 | Sandpile | Self-organized criticality | Grains fall one at a time onto the center; any square holding four spills one onto each neighbor. The pile grows into a fractal. Hold a finger to pour grains there. Each avalanche is heard by its size, from a tick to a long roar. Shake drops a grain everywhere at once |
 | 22 | Call | Call and response | Five glowing stones sing a short phrase, then wait. Tap the stones to sing it back: get it right and the phrase grows by one note; get it wrong and it simply sings again. No answer, and it sings again later. The scale and key are new each visit. Shake shortens the phrase |
 | 23 | Frost | Diffusion-limited aggregation | Wandering specks stick wherever they touch the crystal, and it grows into branches. Its symmetry is new each visit (none, four-fold, six-fold like a snowflake, eight or twelve). Tilt is the wind and bends the growth; your finger is warm and melts it. Colder weather where you are makes it grow faster and bluer. Shake starts again |
-| 24 | Fireflies | Synchrony from neighbours (pulse-coupled oscillators) | Each firefly flashes on its own clock and, when it does, pushes nearby clocks forward. Over a minute or two the field falls into step and flashes as one, with a chord. A touch scatters the ones near it; a tap is a flash of your own that nudges its neighbours. Tilt drifts them |
-| 25 | Mould | A network with no planner (Physarum) | Thousands of blind walkers each follow the scent the others leave. Tap to place food (up to five) and they build roads between it. Drag to wipe trails; double-tap clears the food; shake starts again. The sensing angles and colour are new each visit |
+| 24 | Fireflies | Synchrony from neighbors (pulse-coupled oscillators) | Each firefly flashes on its own clock and, when it does, pushes nearby clocks forward. Over a minute or two the field falls into step and flashes as one, with a chord. A touch scatters the ones near it; a tap is a flash of your own that nudges its neighbors. Tilt drifts them |
+| 25 | Mold | A network with no planner (Physarum) | Thousands of blind walkers each follow the scent the others leave. Tap to place food (up to five) and they build roads between it. Drag to wipe trails; double-tap clears the food; shake starts again. The sensing angles and color are new each visit |
 | 26 | Ripple | Waves add up (the wave equation) | A dark pool. Tap to drop a stone; drag to trail a wake; hold and your finger beats on the water; double-tap to plant a source that keeps beating (up to three), so their waves cross and cancel. Real rain falls on it |
 | 27 | Staircase | A scale that rises for ever (Shepard tones) | A spiral stair seen from above, twelve steps to a turn and each turn half the size, so it never ends. Drag up or down (or scroll) to climb or descend; every step is a Shepard tone that rises without ever getting higher |
 | 28 | Penrose | Order that never repeats (Penrose tiling) | Two rhombs cover the floor without ever repeating. The tiling keeps dividing for the first half minute. Tap a tile and every tile of the same shape turned the same way lights and rings. Double-tap or scroll to zoom; shake turns it |
@@ -61,8 +61,8 @@ Forty-eight movements drift into one another on their own. Add `#m0` to `#m47` t
 | 37 | Crossing | Two at once | Two lighter movements run together, one seen through the other, and both answer your touch. A different pair each visit |
 | 38 | Ink | Marbling (ebru, suminagashi) | Ink dropped on water and combed, on paper. Each drop pushes all the ink before it outward, keeping its area; each comb drags it along (the mathematics of Jaffer and Lu). An unseen hand makes bullseyes, scattered drops, combs, waves and swirls in a different order each visit; after about two minutes the paper is lifted and a new sheet laid down. Tap to drop ink, hold to drop ring after ring, drag to comb, double-tap to swirl, shake for a new sheet |
 | 39 | Jelly | Bioluminescence | Jellyfish pulse slowly upward with trailing tentacles, through marine snow and shafts of light. Over two and a half minutes the water darkens as if you were sinking, and they glow brighter. Touch one and it lights; drag to push them; shake and they all flash |
-| 40 | Silk | Threads on a current | Hundreds of threads of light carried by a slowly changing current (a curl of noise), woven over each other until the screen is cloth; the colours rotate every forty-five seconds. Your finger is an eddy and hums as it moves; double-tap thins the weave |
-| 41 | Leaf | How veins grow (space colonisation) | A leaf of a new shape each visit (oval, lance, heart or lobed, in your season's colours) grows while its veins grow inside it toward the places that need water, each as thick as the veins it feeds. It ripens, turns, falls, and another begins. Hold it to the light: the veins glow where your finger is. Tap to make it grow there; shake and it falls |
+| 40 | Silk | Threads on a current | Hundreds of threads of light carried by a slowly changing current (a curl of noise), woven over each other until the screen is cloth; the colors rotate every forty-five seconds. Your finger is an eddy and hums as it moves; double-tap thins the weave |
+| 41 | Leaf | How veins grow (space colonisation) | A leaf of a new shape each visit (oval, lance, heart or lobed, in your season's colors) grows while its veins grow inside it toward the places that need water, each as thick as the veins it feeds. It ripens, turns, falls, and another begins. Hold it to the light: the veins glow where your finger is. Tap to make it grow there; shake and it falls |
 | 42 | Meadow | A life cycle | Three kinds of flower, invented for the visit, sprout, open, blaze, wilt and go to seed, and the seeds blow away. Pollen drifts; real wind sways them. Drag to send a gust; shake and they go to seed |
 | 43 | Sky | A day | A whole day over the hills in two and a half minutes, starting from your own hour, with the real length of your day for your latitude and season: dawn, noon, the golden hour, dusk and stars, clouds lit by the hour (as many as the real cloud cover), birds at dawn and crickets at night. Drag sideways to move through time |
 | 44 | Dunes | Wind on sand | A dune field from above, migrating downwind, with grains lifted off the crests; a low sun crosses the sky so every shadow turns. Drag to turn the wind; shake for a sandstorm |
@@ -72,7 +72,7 @@ Forty-eight movements drift into one another on their own. Add `#m0` to `#m47` t
 
 ## Lenses, crossings and the key of the day
 
-- **Lenses:** now and then a movement is seen through a lens: a mirror, four mirrors, an echo (trails), a window in a window, a slow focus (it comes into focus while you leave it alone, and goes blocky again while you touch it), a slowly drifting colour, a shy grey (touch, and the colour drains), slowed time (touch, and everything nearly stops) or a sway that follows the tilt. Returning visitors meet them more often (up to about two movements in five). **Twist two fingers** to turn to the next lens, or to none.
+- **Lenses:** now and then a movement is seen through a lens: a mirror, four mirrors, an echo (trails), a window in a window, a slow focus (it comes into focus while you leave it alone, and goes blocky again while you touch it), a slowly drifting color, a shy gray (touch, and the color drains), slowed time (touch, and everything nearly stops) or a sway that follows the tilt. Returning visitors meet them more often (up to about two movements in five). **Twist two fingers** to turn to the next lens, or to none.
 - **Crossings:** one of the movements is always two at once (see Crossing above).
 - **The key of the day:** the whole piece is transposed by up to two semitones up or down, a different key each day.
 
@@ -152,7 +152,7 @@ It knows *when* you are, roughly *where* you are, and a little of what is happen
 - **The real sky in Absence:**
   - the 53 brightest stars, with faint lines for Orion, the Plough, Cassiopeia, the Summer Triangle and the Southern Cross;
   - the Moon at its real position and phase;
-  - the sky colour following the real Sun through night, twilight and day.
+  - the sky color following the real Sun through night, twilight and day.
 - **Golden hour and blue hour** tint every movement around the real sunrise and sunset.
 - **True noon:** for a few minutes at solar noon, the Cave's object casts no shadow.
 - **The other side of the world:** when it's deep night for you, a faint glow under the hill marks the daylight on the far side of the Earth.
@@ -186,14 +186,14 @@ Your country comes from your timezone (or your browser's region), and your state
 | Lunar New Year | Red and gold lanterns rising |
 | Diwali | A row of lamps |
 | Eid | Lanterns and a crescent moon |
-| Holi | Clouds of coloured powder |
+| Holi | Clouds of colored powder |
 | Hanukkah | One more candle each night, with the shamash |
 | Día de Muertos, All Souls | Marigold petals |
 | St Patrick's Day | Green |
 | Labour Day | Rest: everything slows down |
 | Any other public holiday | A few gold motes |
 
-Some festivals are also recognised without the network, from built-in date tables (through 2030), where they're widely observed: Lunar New Year, Diwali, Eid al-Fitr and Eid al-Adha, Holi, Hanukkah, Halloween and Día de Muertos. Lunar dates can differ by a day locally. The piece's accent colours and Absence's blossoms take the holiday's colours.
+Some festivals are also recognized without the network, from built-in date tables (through 2030), where they're widely observed: Lunar New Year, Diwali, Eid al-Fitr and Eid al-Adha, Holi, Hanukkah, Halloween and Día de Muertos. Lunar dates can differ by a day locally. The piece's accent colors and Absence's blossoms take the holiday's colors.
 
 ### Time of day
 
@@ -231,7 +231,7 @@ Some festivals are also recognised without the network, from built-in date table
 - **Today's closest asteroid** (NASA NeoWs) is the Three Bodies visitor.
 - **The Arctic:** a white floe in Unbreaking, as large as the real sea ice is now compared with the same month in 1979.
 - **Bitcoin:** each new block on the chain (mempool.space) makes a vessel whole.
-- **A painting's colour:** Droste's first colour comes from a painting made exactly a hundred years ago (Art Institute of Chicago).
+- **A painting's color:** Droste's first color comes from a painting made exactly a hundred years ago (Art Institute of Chicago).
 - **Wikipedia:** Murmur is every new Wikipedia page, live.
 - **UK only:** when the electricity grid is carbon-heavy (carbonintensity.org.uk), the piece is a little dimmer.
 
@@ -274,13 +274,13 @@ The newest movements have a third constellation, below the key: an hourglass. Co
 | Unbreaking | Get all three vessels whole at once: they ring together and stay gold for the rest of the visit |
 | The Cave | Tap the little figure and it turns and walks away. It doesn't come back this visit |
 | Asemic | Smudge one whole line of writing away, and the pen writes a single real word in its place ("again") |
-| Droste | Hold perfectly still at the exact centre of the tunnel and you fall through to the eye |
+| Droste | Hold perfectly still at the exact center of the tunnel and you fall through to the eye |
 | Sunflower | Bend the angle to a Fibonacci number of spokes (5, 8, 13, 21, 34, 55) and hold it |
 | Butterfly | Tap the orange point itself and the two butterflies become one |
 | Chladni | Hold one note without moving for eight seconds and the plate resonates and throws its sand |
 | Epicycles | Draw a near-perfect circle: it needs only one circle, and it turns gold |
 | Relativity | Three fingers (or Shift and a press) make an event horizon that swallows clocks |
-| Murmur | Hold still for ten seconds: the field connects to its centre |
+| Murmur | Hold still for ten seconds: the field connects to its center |
 | Today | Change the pattern until your difference reaches both edges of the page |
 | Pendulums | Strum across every pendulum in one sweep: they ring as a chord and turn gold |
 | Skin | Paint until the pattern reaches all four edges |
@@ -291,8 +291,8 @@ The newest movements have a third constellation, below the key: an hourglass. Co
 |---|---|
 | Rings | Line up every gap so the light gets out (it only counts once you've touched the rings) |
 | Labyrinth | Reach the heart of the maze |
-| Ant | Under the classic two-colour rule, wait: after about ten thousand steps of chaos the ant builds a straight road and leaves |
-| Flock | Circle your finger steadily around the flock until they all turn around one empty centre (a mill) and hold it for a few seconds: they turn gold |
+| Ant | Under the classic two-color rule, wait: after about ten thousand steps of chaos the ant builds a straight road and leaves |
+| Flock | Circle your finger steadily around the flock until they all turn around one empty center (a mill) and hold it for a few seconds: they turn gold |
 | Harmonograph | Tune the two pendulums to an exact simple ratio and hold it: the ink turns gold and a bell rings at that interval |
 | Sandpile | One grain, dropped on its own, sets off an avalanche of more than 2,500 topplings (pour first, then let go) |
 | Call | Answer the stones correctly until the phrase is seven notes long: they turn gold |
@@ -303,7 +303,7 @@ The newest movements have a third constellation, below the key: an hourglass. Co
 | Where | Secret |
 |---|---|
 | Fireflies | Once they flash as one, tap in time with four flashes in a row |
-| Mould | Put down three pieces of food and wait until the mould links all three |
+| Mold | Put down three pieces of food and wait until the mold links all three |
 | Ripple | Keep two beating sources going (double-tap to plant them, or one planted and one held) for six seconds |
 | Staircase | Climb (or descend) 24 steps without turning back |
 | Penrose | Touch a tile of every one of the ten kinds (two shapes, five turns) |
@@ -379,7 +379,7 @@ The tab title is "timesbane" while you watch. When you switch tabs it changes to
 | Call | it is waiting for an answer |
 | Frost | it is still freezing |
 | Fireflies | they are falling into step |
-| Mould | it is finding the shortest way |
+| Mold | it is finding the shortest way |
 | Ripple | the water is still moving |
 | Staircase | it is still going down |
 | Penrose | it is still not repeating |
@@ -426,9 +426,9 @@ Everything is synthesised live with Web Audio: a drone in a different key for ea
 - the two pendulums beating against each other (Harmonograph);
 - each avalanche, by its size (Sandpile);
 - the phrase itself (Call);
-- each speck freezing on, pitched by its distance from the centre (Frost);
+- each speck freezing on, pitched by its distance from the center (Frost);
 - the field flashing together (Fireflies);
-- the food the mould is reaching (Mould);
+- the food the mold is reaching (Mold);
 - stones in the pool (Ripple);
 - endless Shepard tones (Staircase);
 - the ten kinds of tile (Penrose);
