@@ -12,6 +12,7 @@
     "smoke": "npm run build && node scripts/smoke.mjs"
   },
   "dependencies": {
+    "@capacitor/android": "^8.6.2",
     "@capacitor/core": "8.6.2",
     "@capacitor/ios": "8.6.2"
   },
