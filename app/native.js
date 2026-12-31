@@ -62,6 +62,8 @@ setTimeout(() => N.battery().then(battery).catch(() => {}), 2500);
 
 // ---------- the patron ----------
 const css = document.createElement('link'); css.rel = 'stylesheet'; css.href = 'native.css'; document.head.appendChild(css);
+const ANDROID = globalThis.Capacitor?.getPlatform?.() === 'android'; // the same piece runs in the iPhone and Android apps
+const STORE = ANDROID ? 'Google Play' : 'the App Store', ACCOUNT = ANDROID ? 'Google account' : 'Apple Account';
 let patron = false, price = null, sheet = null, busy = false;
 try { patron = localStorage.getItem('tb.patron') === '1'; } catch (e) {}
 
@@ -94,7 +96,7 @@ function render(note = '') {
     card.append(ul);
     const buy = el('button', 'tb-main', price ? `Become a patron · ${price}` : 'Become a patron'); buy.type = 'button'; buy.addEventListener('click', () => purchase(buy));
     const later = el('button', 'tb-quiet', 'Not now'); later.type = 'button'; later.addEventListener('click', close);
-    const restore = el('button', 'tb-link', 'Became a patron before, on this Apple Account? Restore it'); restore.type = 'button'; restore.addEventListener('click', () => restoreIt(restore));
+    const restore = el('button', 'tb-link', `Became a patron before, on this ${ACCOUNT}? Restore it`); restore.type = 'button'; restore.addEventListener('click', () => restoreIt(restore));
     card.append(buy, later, restore);
   }
   const n = el('p', 'tb-note', note); n.setAttribute('aria-live', 'polite'); card.append(n);
@@ -103,7 +105,7 @@ function render(note = '') {
 
 async function purchase(btn) {
   if (busy) return; busy = true;
-  btn.disabled = true; btn.textContent = 'Connecting to the App Store…';
+  btn.disabled = true; btn.textContent = `Connecting to ${STORE}…`;
   const step = await N.addListener('patronStep', ({ step: s }) => { if (s === 'found') btn.textContent = 'Opening the purchase sheet…'; }).catch(() => null);
   let r; try { r = await N.buyPatron(); } catch (e) { r = { error: 'failed' }; }
   step?.remove?.();
@@ -111,16 +113,16 @@ async function purchase(btn) {
   if (r.patron) { setPatron(true); render(); N.haptic({ pattern: [20, 40, 60] }).catch(() => {}); return; }
   if (r.cancelled) return render();
   if (r.pending) return render('Waiting for approval… It will unlock by itself once it’s approved.');
-  if (r.error === 'unavailable') return render(`The App Store isn’t answering right now. Please try again later. (${r.detail || 'unavailable'})`);
+  if (r.error === 'unavailable') return render(`${ANDROID ? STORE : 'The App Store'} isn’t answering right now. Please try again later. (${r.detail || 'unavailable'})`);
   render(`The purchase didn’t go through. (${r.error || 'unknown'})`);
 }
 async function restoreIt(btn) {
   if (busy) return; busy = true;
-  btn.disabled = true; btn.textContent = 'Checking with the App Store…';
+  btn.disabled = true; btn.textContent = `Checking with ${STORE}…`;
   let r; try { r = await N.restorePatron(); } catch (e) { r = { error: 'failed' }; }
   busy = false;
   if (r.patron) { setPatron(true); return render(); }
-  render(r.error ? `Couldn’t reach the App Store. (${r.error})` : 'No patron’s gift was found for this Apple Account.');
+  render(r.error ? `Couldn’t reach ${STORE}. (${r.error})` : `No patron’s gift was found for this ${ACCOUNT}.`);
 }
 
 function open() {
@@ -152,3 +154,13 @@ window.tbKeep = () => {
 
 // for the smoke test
 export const _test = { open, close, setPatron, get patron() { return patron; } };
+
+// Android's back button or gesture: without a handler it closes the app from any screen. Close what's open
+// first, then go back a screen, and only then leave (Android keeps the app in the background).
+if (globalThis.Capacitor?.getPlatform?.() === 'android') {
+  const sys = registerPlugin('App'); // @capacitor/app
+  sys.addListener('backButton', () => {
+    if (sheet && !sheet.hidden) { if (!busy) close(); return; }
+    sys.minimizeApp();
+  }).catch(() => {});
+}
